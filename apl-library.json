@@ -1,0 +1,20 @@
+{
+  "name": "hcloud",
+  "package": "hcloud",
+  "version": "1.0.0",
+  "title": "مكتبة hcloud — هتزنر كلاود للغة APL",
+  "description": "هتزنر كلاود. كلمات عربية للغة APL تلف حزمة hcloud.",
+  "entry": "hcloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hcloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hcloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hcloud"
+}
